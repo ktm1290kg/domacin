@@ -1,0 +1,32 @@
+{
+ "slug": "cepac-drva-8t",
+ "naziv": "Hidraulični cepač drva 8 t, monofazni 230 V",
+ "brief_br": 6,
+ "varijanta_sku": "8 t, 230 V monofazni",
+ "status": "ČEKA ALIBABA PROLAZ — Alibaba iz oblaka vraća CAPTCHA, Chrome na Macu nije bio povezan (2026-12-01)",
+ "platforme": {
+  "alibaba": {
+   "pretraga": "hydraulic log splitter 8 ton 220V",
+   "filteri": "Trade Assurance + Verified, sort po prodaji",
+   "oglasi": []
+  },
+  "1688": "nije probano — nedostupno na računaru (Miloš), proba u Chrome-u čeka povezivanje"
+ },
+ "uporedna_cena": "Scheppach HL810 8 t 514,99 € (merkur.si); Garden Master 14 t 159.989 din (eKupi) — druga veličina",
+ "pravilo": "trošak € = cena 1 kom $ × 1,35; neto marža = (P/1,2 − trošak)/(P/1,2); prag 30 % (27–29 granično)",
+ "kurs": "RSD ÷ 117,5 = € (skill); ECB nedostupan iz ove sesije",
+ "prag_nabavke": {
+  "osnov": "prodajna = uporedna 514.99 €  = 60 511 RSD",
+  "max_cena_1kom_usd_za_30pct": 222.5,
+  "max_cena_1kom_usd_za_27pct": 232.1,
+  "napomena": "Ako 3 najjeftinija ozbiljna oglasa (cena za 1 kom) budu iznad ovoga, artikal ide u rezervu."
+ },
+ "korak_0b": null,
+ "prodajna_cena_rsd": "pitati",
+ "istorija": [
+  {
+   "datum": "2026-12-01",
+   "zapis": "kreiran kostur; prag nabavke izračunat iz briefa; oglasi nisu prikupljeni (CAPTCHA na Alibabi iz oblaka)"
+  }
+ ]
+}

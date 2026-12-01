@@ -1,0 +1,36 @@
+{
+ "slug": "masina-za-mlevenje-mesa-22",
+ "naziv": "Električna mašina za mlevenje mesa br. 22/32, profesionalna",
+ "brief_br": 2,
+ "varijanta_sku": "br. 22 ili 32, profesionalna",
+ "status": "ČEKA ALIBABA PROLAZ — Alibaba iz oblaka vraća CAPTCHA, Chrome na Macu nije bio povezan (2026-12-01)",
+ "platforme": {
+  "alibaba": {
+   "pretraga": "commercial electric meat grinder 22",
+   "filteri": "Trade Assurance + Verified, sort po prodaji",
+   "oglasi": []
+  },
+  "1688": "nije probano — nedostupno na računaru (Miloš), proba u Chrome-u čeka povezivanje"
+ },
+ "uporedna_cena": "samo kućne br. 22 (Gorenje 11.290 din, Porkert 12.199 din) — profesionalne nema",
+ "pravilo": "trošak € = cena 1 kom $ × 1,35; neto marža = (P/1,2 − trošak)/(P/1,2); prag 30 % (27–29 granično)",
+ "kurs": "RSD ÷ 117,5 = € (skill); ECB nedostupan iz ove sesije",
+ "prag_nabavke": {
+  "osnov": "nema uporedne cene u Srbiji — prodajna cena: pitati",
+  "tabela_max_usd_za_30pct": {
+   "15000 RSD": 55.2,
+   "20000 RSD": 73.5,
+   "25000 RSD": 91.9,
+   "30000 RSD": 110.3,
+   "40000 RSD": 147.1
+  }
+ },
+ "korak_0b": null,
+ "prodajna_cena_rsd": "pitati",
+ "istorija": [
+  {
+   "datum": "2026-12-01",
+   "zapis": "kreiran kostur; prag nabavke izračunat iz briefa; oglasi nisu prikupljeni (CAPTCHA na Alibabi iz oblaka)"
+  }
+ ]
+}
